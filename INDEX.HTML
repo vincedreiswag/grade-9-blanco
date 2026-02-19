@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Contact Form</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- 🔹 NAVIGATION BAR -->
+    <nav>
+        <div class="logo">Emergency Portal</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#contact">Email</a></li>
+            <li><a href="#message">Message</a></li>
+            <li><a href="#form">Submit</a></li>
+        </ul>
+    </nav>
+
+    <!-- 🔹 HOME SECTION -->
+    <section id="home" class="section home">
+        <h1>Emergency Contact System</h1>
+        <p>Please fill out the form below so we can reach someone in case of emergency.</p>
+    </section>
+
+    <!-- 🔹 FORM SECTION -->
+    <section id="form" class="section">
+        <div class="form-container">
+            <h2>Emergency Contact Form</h2>
+
+            <form>
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter full name" required />
+
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter phone number" required />
+
+                <label id="contact">Email Address</label>
+                <input type="email" placeholder="Enter email" required />
+
+                <label>Relationship</label>
+                <input type="text" placeholder="e.g. Parent, Guardian" required />
+
+                <label id="message">Emergency Message</label>
+                <textarea rows="4" placeholder="Medical conditions, allergies, etc."></textarea>
+
+                <button type="submit">Submit Form</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Emergency Contact System</p>
+    </footer>
+
+</body>
+</html>
